@@ -1,0 +1,28 @@
+# ---- work-in-progress / personal history ----
+0_RTL/99_history/
+1_TB/99_history/
+2_SIM/99_history/
+
+# ---- simulation output directories (created by trun.py) ----
+# trun.py makes test_YYYYMMDD_HHMMSS/ (or -dir_name) per run and drops
+# xvlog.log / xelab.log / test.log / layer_result.log / tb_top.wdb /
+# xsim.covdb/ / cov_report/ inside it.
+test_*/
+
+# ---- Vivado / xsim build artifacts ----
+xsim.dir/
+xsim.covdb/
+cov_report/
+.Xil/
+.hbs/
+*.jou
+*.log
+*.pb
+*.wdb
+*.wcfg
+*.str
+xsc.log
+dpi.so
+*webtalk*
+*backup*
+*trace*
